@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **react**
 
-- 📫 How to reach me **ya53114808@gmail.com**
+- 📫 How to reach me **logwithjo@gmail.com**
 
 - ⚡ Fun fact **I think I am BodyBuilder**
 
