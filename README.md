@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **react**
 
-- 👨‍💻 All of my projects are available at [https://github.com/LogWithJo](https://github.com/LogWithJo)
+- 👨‍💻 All of my projects are available at [[https://github.com/LogWithJo](https://github.com/LogWithJo?tab=repositories)]([https://github.com/LogWithJo](https://github.com/LogWithJo?tab=repositories))
 
 - 💬 Ask me about **react**
 
