@@ -1,6 +1,6 @@
 # Hi, I'm Youssef Ashraf 👋
 
-**Frontend / Full-Stack Developer** building web apps with React, TypeScript and Supabase.
+**Full-Stack Developer** building web apps with React, TypeScript and Supabase.
 
 [Portfolio](https://logwithjo.vercel.app) · [Email](mailto:logwithjo@gmail.com)
 
